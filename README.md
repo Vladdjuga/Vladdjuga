@@ -84,7 +84,7 @@
   - **Stack**: `.NET 10`, `ASP.NET Core`, `MongoDB`, `System.Threading.Channels`, `SignalR`.
   - **Highlights**: High-throughput bounded in-process event bus with natural backpressure, custom DI Mediator, Result pattern error modeling, swappable bus interfaces, and embedded MongoDB containerization.
 
-- **[Anonymous Real-Time Chat]([https://github.com/vladdjuga/real-time-chat](https://github.com/Vladdjuga/goroom))**
+- **[Anonymous Real-Time Chat](https://github.com/Vladdjuga/goroom)**
   - *Omegle-style anonymous pairing service with zero database overhead.*
   - **Stack**: `Go 1.24`, `Gin`, `WebSockets`, `MVC Architecture`.
   - **Highlights**: Pure in-memory concurrency model using thread-safe matching queues and mutexes, WebSocket message routing, and automated deployment configs for Render & Railway.
